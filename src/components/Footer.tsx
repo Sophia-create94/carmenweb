@@ -24,7 +24,7 @@ const Footer = () => {
         </div>
 
         <div className="contact-info-section">
-          <h2>Praxiszeiten</h2>
+          <h2>Sprechzeiten</h2>
           <p>
             <strong>Montag, Dienstag &amp; Donnerstag</strong>
             <br /> 9:00 - 12:00 Uhr &amp; 15:00 - 17:00 Uhr

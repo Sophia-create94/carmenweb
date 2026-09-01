@@ -20,11 +20,6 @@ const teamMembers = [
     role: "Leitende Medizinische Fachangestellte",
   },
   {
-    image: "/img/team-gallery/Team-Maria.jpg",
-    name: "Maria Pucci-Hidalgo",
-    role: "Medizinische Fachangestellte",
-  },
-  {
     image: "/img/team-gallery/Team-Chiara.jpeg",
     name: "Chiara-Sophi Lauricella",
     role: "Medizinische Fachangestellte",

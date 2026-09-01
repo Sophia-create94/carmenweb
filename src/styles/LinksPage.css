@@ -18,22 +18,23 @@
 }
 
 .link-button {
-  width: 156px;
-  background-color: #87C9A3;
+  width: 250px;
+  background-color: #34805a;
   color: white;
   text-decoration: none;
   padding: 1rem 1.2rem;
   border-radius: 3px;
   font-weight: bold;
+  font-size: 16px;
   text-align: center;
+  white-space: nowrap;
   flex-shrink: 0;
   transition: background-color 0.3s ease;
   margin-right: 4rem;
-  overflow-wrap: break-word;
 }
 
 .link-button:hover {
-  background-color: #5aa87c;
+  background-color: #2a6b4a;
 }
 
 .link-description {

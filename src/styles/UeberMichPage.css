@@ -1,0 +1,34 @@
+.ueber-mich-layout {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.ueber-mich-photo {
+  width: 260px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  height: auto;
+}
+
+.ueber-mich-text p {
+  margin: 0 0 1rem;
+}
+
+.ueber-mich-text p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .ueber-mich-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .ueber-mich-photo {
+    width: 100%;
+    max-width: 300px;
+  }
+}

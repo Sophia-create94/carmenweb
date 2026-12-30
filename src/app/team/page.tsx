@@ -15,14 +15,14 @@ const teamMembers = [
     role: "Fachärztin für Kinderheilkunde und Jugendmedizin",
   },
   {
-    image: "/img/team-gallery/Team-Seyma.jpeg",
-    name: "Seyma Yilmaz",
-    role: "Leitende Medizinische Fachangestellte",
+    image: "/img/team-gallery/placeholder.svg",
+    name: "Maryam Shafiq",
+    role: "Medizinische Fachangestellte",
   },
   {
-    image: "/img/team-gallery/Team-Chiara.jpeg",
-    name: "Chiara-Sophi Lauricella",
-    role: "Medizinische Fachangestellte",
+    image: "/img/team-gallery/placeholder.svg",
+    name: "Sandra Röger",
+    role: "Kinderkrankenschwester",
   },
   {
     image: "/img/team-gallery/Team-Safia.jpeg",
